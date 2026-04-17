@@ -1,0 +1,62 @@
+[
+  {
+    "id": "forest_breath",
+    "title": "Forest Breath",
+    "tag": "Nature",
+    "durationMinutes": 15,
+    "imageUrl": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80",
+    "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    "description": "Soft wind, distant birds, and rustling leaves for grounding focus.",
+    "sensoryTags": ["Binaural", "Airy", "Organic"]
+  },
+  {
+    "id": "ocean_drift",
+    "title": "Ocean Drift",
+    "tag": "Water",
+    "durationMinutes": 20,
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    "description": "Rhythmic shoreline waves to calm the nervous system.",
+    "sensoryTags": ["Deep", "Fluid", "Immersive"]
+  },
+  {
+    "id": "rainy_window",
+    "title": "Rainy Window",
+    "tag": "Rain",
+    "durationMinutes": 10,
+    "imageUrl": "https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=1200&q=80",
+    "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+    "description": "Gentle rain texture for introspective writing.",
+    "sensoryTags": ["Soft", "Nocturnal", "Cozy"]
+  },
+  {
+    "id": "deep_space",
+    "title": "Deep Space",
+    "tag": "Sci-Fi",
+    "durationMinutes": 25,
+    "imageUrl": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=80",
+    "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+    "description": "Sparse ambient drones for deep concentration sessions.",
+    "sensoryTags": ["Wide", "Ethereal", "Low-Frequency"]
+  },
+  {
+    "id": "cafe_focus",
+    "title": "Cafe Focus",
+    "tag": "Urban",
+    "durationMinutes": 30,
+    "imageUrl": "https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=80",
+    "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+    "description": "Subtle cafe murmur and soft movement for productive flow.",
+    "sensoryTags": ["Warm", "Human", "Textured"]
+  },
+  {
+    "id": "mountain_night",
+    "title": "Mountain Night",
+    "tag": "Night",
+    "durationMinutes": 18,
+    "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1200&q=80",
+    "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",
+    "description": "Cool nocturnal ambience with distant wind and crickets.",
+    "sensoryTags": ["Dark", "Still", "Expansive"]
+  }
+]
